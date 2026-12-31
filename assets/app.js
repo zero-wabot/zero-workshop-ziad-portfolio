@@ -6,7 +6,7 @@
   function save(){ try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch(e) {} }
   function money(n){ n = Number(n) || 0; var t = (Math.round(n * 100) / 100).toString(); return t + ' ' + (S.currency || 'ج.م'); }
   function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-  function ph(p){ return '<div class="z-ph"></div>'; },
+  function ph(p){ return '<div class="z-ph"></div>'; }
   function imgHtml(p){ var s = String(p.img || '');
     return '<div class="z-ph" style="background:' + (s || 'linear-gradient(135deg,#1d2436,#0f1422)') + '"></div>';
     return '<div class="z-ph" style="background:' + (s || 'linear-gradient(135deg,#1d2436,#0f1422)') + '"><span>' + String(p.name || '?').charAt(0) + '</span></div>'; }
